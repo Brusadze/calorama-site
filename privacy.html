@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calorama Privacy Policy</title>
+  <meta name="description" content="How Calorama collects, uses and protects your data.">
+  <meta name="theme-color" content="#1f7a6b">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="img/logo.png" alt="">Calorama</a>
+      <nav><a href="./#features">Features</a><a href="support.html">Support</a></nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 29 November 2026</p>
+
+    <p>This policy explains what personal data the Calorama app ("Calorama", "we") processes, why, and what rights you have. We designed Calorama to collect as little as possible: there is no advertising, no analytics tracking and no selling of data.</p>
+
+    <h2>1. Who is responsible</h2>
+    <p>The data controller is Badri Rusadze, Barcelona, Spain. Contact: <a href="mailto:barobadria@gmail.com">barobadria@gmail.com</a>.</p>
+
+    <h2>2. What we process and why</h2>
+    <h3>Account</h3>
+    <ul>
+      <li>Email address and password (the password is handled by Firebase Authentication and never visible to us), to create your account, verify your email and let you sign in. Legal basis: performance of the contract (GDPR art. 6(1)(b)).</li>
+    </ul>
+    <h3>Health and nutrition data</h3>
+    <ul>
+      <li>Profile data you enter (sex, age, height, weight, activity level, goal), your calorie and macro targets, food diary entries, weight log and water or fasting records, to calculate your plan and show your progress.</li>
+      <li>This is health data, a special category under GDPR art. 9. We process it only with your explicit consent (art. 9(2)(a)), which you give during setup and can withdraw at any time by deleting your account.</li>
+    </ul>
+    <h3>AI features</h3>
+    <ul>
+      <li>When you use photo scan, "Type it", meal ideas or the AI assistant, the photo or text you submit (and, for meal ideas and the assistant, your remaining calories and targets) is sent to Google's Gemini models through Firebase AI Logic to generate the estimate or answer. It is used only to produce that response. Meal photos are not stored on our servers; the photo you keep in your diary stays on your device.</li>
+      <li>For typed meals, a picture of the dish may be generated from the dish name.</li>
+    </ul>
+    <h3>Barcode lookups</h3>
+    <ul><li>The barcode number you scan is sent to Open Food Facts (openfoodfacts.org) to retrieve product information. No personal data is sent with it.</li></ul>
+    <h3>Community, achievements and profile picture</h3>
+    <ul>
+      <li>If you join a community group or the leaderboard, your chosen public name, optional profile picture, posts, reactions, points and level are visible to other signed-in users. Reports you submit about posts are visible to us for moderation. Legal basis: performance of the contract and our legitimate interest in keeping the community safe (art. 6(1)(f)).</li>
+      <li>Your profile picture is stored in Firebase Storage.</li>
+    </ul>
+    <h3>Devices and notifications</h3>
+    <ul>
+      <li>To limit an account to 3 devices, we store a random identifier for each installation, the device model name (e.g. "iPhone 16 Pro"), the platform and when it was last used.</li>
+      <li>If you allow notifications, a push token from Firebase Cloud Messaging is stored to deliver reminders and news. You can turn notifications off in your device settings.</li>
+    </ul>
+    <h3>Usage limits and purchases</h3>
+    <ul>
+      <li>We count how many photo scans, typed meals and barcode scans you use each month to apply the free plan limits.</li>
+      <li>Purchases are processed by Apple. We do not receive your payment details; we only receive confirmation that a subscription is active.</li>
+    </ul>
+
+    <h2>3. Where your data is stored</h2>
+    <p>Your account data is stored with Google Firebase (Google Ireland Limited) in the European Union (Realtime Database in the europe-west1 region). Calorama also keeps a copy on your device so it works offline. AI requests are processed by Google under its terms for Firebase AI Logic and the Gemini API; where data is processed outside the EU, Google relies on the EU Standard Contractual Clauses.</p>
+
+    <h2>4. Who we share data with</h2>
+    <p>We use these service providers (processors) only to run Calorama: Google (Firebase Authentication, Realtime Database, Storage, Cloud Messaging, In-App Messaging, App Check and AI Logic/Gemini), Apple (App Store purchases) and Open Food Facts (barcode lookups, no personal data). We never sell your data or share it for advertising.</p>
+
+    <h2>5. How long we keep it</h2>
+    <p>We keep your data while your account exists. When you delete your account in the app, your data is deleted from our database; backups held by our providers are overwritten within their standard retention periods. Inactive device entries are released after 60 days.</p>
+
+    <h2>6. Your rights</h2>
+    <p>Under the GDPR you can access, correct, export (portability), delete or restrict the processing of your data, object to processing based on legitimate interest, and withdraw consent at any time. You can export your data and delete your account directly in Settings → Privacy &amp; data, or email us. You also have the right to lodge a complaint with your data protection authority (in Spain, the Agencia Española de Protección de Datos, aepd.es).</p>
+
+    <h2>7. Children</h2>
+    <p>Calorama is not intended for children under 16. We do not knowingly collect data from children under 16.</p>
+
+    <h2>8. Security</h2>
+    <p>Data is transmitted over encrypted connections, access to your records is restricted to your own account by database rules, and we use Firebase App Check to block unauthorised clients.</p>
+
+    <h2>9. Changes</h2>
+    <p>If we change this policy we will update the date above and, for significant changes, let you know in the app.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div><a href="./">Home</a><a href="support.html">Support</a><a href="terms.html">Terms of Use</a></div>
+      <div>© Calorama</div>
+    </div>
+  </footer>
+</body>
+</html>
