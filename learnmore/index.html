@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Calorama: AI Calorie Counter</title>
+  <meta name="description" content="Download Calorama, the AI calorie counter, on the App Store or Google Play.">
+  <meta property="og:title" content="Calorama: AI Calorie Counter">
+  <meta property="og:description" content="Snap your plate. AI counts it. Calories and macros in seconds.">
+  <meta property="og:image" content="https://brusadze.github.io/calorama-site/img/og.jpg">
+  <meta name="theme-color" content="#1f7a6b">
+  <link rel="icon" href="../img/favicon.png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <script>
+    // Send phones straight to their store; everyone else sees both links.
+    (function () {
+      var IOS = 'https://apps.apple.com/es/app/calorama-ai-calorie-counter/id6838458842';
+      var ANDROID = 'https://play.google.com/store/apps/details?id=es.caloramas.app&hl=en';
+      var ua = navigator.userAgent || '';
+      // iPadOS reports itself as a Mac, but Macs have no touch screen.
+      var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+        (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      if (isIOS) location.replace(IOS);
+      else if (isAndroid) location.replace(ANDROID);
+    })();
+  </script>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .get { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 40px 20px; }
+    .get .logo { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.12); }
+    .get h1 { font-size: 30px; margin: 22px 0 8px; }
+    .get p { color: var(--muted); margin: 0 0 28px; }
+    .stores { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .store { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border-radius: 14px; background: #181e1c; color: #fff; text-decoration: none; font-weight: 700; font-size: 16px; border: 1px solid rgba(255,255,255,.16); }
+    .store.play { background: #1f7a6b; }
+    .store svg { width: 22px; height: 22px; fill: currentColor; }
+    .home { display: inline-block; margin-top: 26px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="get">
+    <div>
+      <img class="logo" src="../img/logo.png" alt="Calorama logo">
+      <h1>Get Calorama</h1>
+      <p>Snap your plate. AI counts it.</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/es/app/calorama-ai-calorie-counter/id6838458842">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.84-3.49.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.93 1.16 9.2.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.7zM14.08 5.84c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg>
+          App Store
+        </a>
+        <a class="store play" href="https://play.google.com/store/apps/details?id=es.caloramas.app&amp;hl=en">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.23.25-.36.63-.36 1.12v17.36c0 .49.13.87.36 1.12l.06.06 9.72-9.72v-.23L3.66 2.14l-.06.06zM16.62 15.38l-3.24-3.24v-.23l3.24-3.24.07.04 3.84 2.18c1.1.62 1.1 1.64 0 2.27l-3.84 2.18-.07.04zM16.69 15.34L13.38 12 3.6 21.78c.36.38.96.43 1.63.05l11.46-6.49M16.69 8.66L5.23 2.17c-.67-.38-1.27-.33-1.63.05L13.38 12l3.31-3.34z"/></svg>
+          Google Play
+        </a>
+      </div>
+      <a class="home" href="../">More about Calorama</a>
+    </div>
+  </main>
+</body>
+</html>
