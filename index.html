@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calorama: AI Calorie Counter</title>
-  <meta name="description" content="Snap a photo of your meal and get calories and macros in seconds. Calorama is an AI calorie counter, food scanner and macro tracker.">
-  <meta property="og:title" content="Calorama: AI Calorie Counter">
+  <title>Calorama: AI Calorie Counter. Snap. Track. Thrive.</title>
+  <meta name="description" content="Snap a photo of your meal and get calories and macros in seconds. Calorama is an AI calorie counter, food scanner and macro tracker for iPhone and Android.">
+  <meta property="og:title" content="Calorama: Snap. Track. Thrive.">
   <meta property="og:description" content="Snap your plate. AI counts it. Calories and macros in seconds.">
-  <meta property="og:image" content="img/og.jpg">
+  <meta property="og:image" content="https://brusadze.github.io/calorama-site/img/og.jpg">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#1f7a6b">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b302a">
   <link rel="icon" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
@@ -18,31 +19,72 @@
   <header class="nav">
     <div class="wrap">
       <a class="brand" href="./"><img src="img/logo.png" alt="">Calorama</a>
-      <nav><a href="#features">Features</a><a href="support.html">Support</a></nav>
+      <nav><a class="hide-sm" href="#features">Features</a><a href="support.html">Support</a><a class="cta" href="#download">Get the app</a></nav>
     </div>
   </header>
 
   <main>
     <div class="hero">
       <div class="wrap">
-        <img class="logo" src="img/logo.png" alt="Calorama logo">
-        <h1>Snap your plate.<br><span>AI counts it.</span></h1>
-        <p class="lead">Calorama turns a photo of your meal into calories and macros in seconds, so you can lose weight, gain muscle or simply eat better without the busywork.</p>
-        <span class="pill">Coming soon to iPhone</span>
+        <div>
+          <img class="logo" src="img/logo.png" alt="Calorama logo">
+          <h1>Calorama</h1>
+          <p class="tagline"><span class="hl">Snap.</span> Track. <span class="hl">Thrive.</span></p>
+          <p class="lead">Take a photo of your plate and AI turns it into calories and macros in seconds. Lose weight, build muscle or simply eat better, without the busywork.</p>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/es/app/calorama-ai-calorie-counter/id6838458842">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.570-2.74-1.78-3.33-1.8-1.42-.14-2.77.84-3.49.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.93 1.16 9.2.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.7zM14.08 5.84c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=es.caloramas.app&amp;hl=en">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.23.25-.36.63-.36 1.12v17.36c0 .49.13.87.36 1.12l.06.06 9.72-9.72v-.23L3.66 2.14l-.06.06zM16.62 15.38l-3.24-3.24v-.23l3.24-3.24.07.04 3.84 2.18c1.1.62 1.1 1.64 0 2.27l-3.84 2.18-.07.04zM16.69 15.34L13.38 12 3.6 21.78c.36.38.96.43 1.63.05l11.46-6.49M16.69 8.66L5.23 2.17c-.67-.38-1.27-.33-1.63.05L13.38 12l3.31-3.34z"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+          </div>
+          <p class="note">Free to start · 14 languages · Your meal photos stay on your phone</p>
+        </div>
+        <div class="fan" aria-hidden="true">
+          <img class="f1" src="img/01_snap.jpg" alt="" width="603" height="1311">
+          <img class="f3" src="img/04_coach.jpg" alt="" width="603" height="1311">
+          <img class="f2" src="img/02_today.jpg" alt="" width="603" height="1311">
+        </div>
       </div>
     </div>
 
-    <div class="wrap">
-      <div class="shots">
-        <img src="img/01_snap.jpg" alt="Scan a meal with your camera" loading="lazy" width="603" height="1311">
-        <img src="img/02_today.jpg" alt="Your day at a glance with calorie and macro rings" loading="lazy" width="603" height="1311">
-        <img src="img/03_progress.jpg" alt="Progress charts, streaks and macros" loading="lazy" width="603" height="1311">
-        <img src="img/04_coach.jpg" alt="Ask the AI nutrition coach" loading="lazy" width="603" height="1311">
+    <section>
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow">How it works</span>
+          <h2>Three steps. A few seconds.</h2>
+          <p class="sub">No weighing, no endless searching. Calorama does the counting so you can get on with your day.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="num">01</span><h3>Snap.</h3><p>Photograph your meal, type what you ate, or scan a barcode. AI estimates the dish, portion, calories and macros.</p></div>
+          <div class="step"><span class="num">02</span><h3>Track.</h3><p>Your calorie and macro rings fill up through the day, with targets calculated from your body and your goal.</p></div>
+          <div class="step"><span class="num">03</span><h3>Thrive.</h3><p>Streaks, weight charts and a friendly AI coach keep you moving toward the result you want.</p></div>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="gallery">
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow" style="color:var(--saffron)">Inside the app</span>
+          <h2>Everything you eat, beautifully clear</h2>
+          <p class="sub">From the first photo to your weekly progress, every screen is designed to be understood at a glance.</p>
+        </div>
+        <div class="shots">
+          <img src="img/01_snap.jpg" alt="Scan a meal with your camera" loading="lazy" width="603" height="1311">
+          <img src="img/02_today.jpg" alt="Your day at a glance with calorie and macro rings" loading="lazy" width="603" height="1311">
+          <img src="img/03_progress.jpg" alt="Progress charts, streaks and macros" loading="lazy" width="603" height="1311">
+          <img src="img/04_coach.jpg" alt="Ask the AI nutrition coach" loading="lazy" width="603" height="1311">
+        </div>
+      </div>
+    </section>
 
     <section id="features">
       <div class="wrap">
+        <span class="eyebrow">Features</span>
         <h2>Tracking that takes seconds</h2>
         <p class="sub">Everything you need to understand what you eat, and nothing you don't.</p>
         <div class="grid">
@@ -64,9 +106,29 @@
         <div class="pro">
           <div>
             <h2>Calorama Pro</h2>
-            <p>Free: 10 photo scans, 10 typed meals and 10 barcode scans every month. Pro: unlimited.</p>
+            <p>Free: 10 photo scans, 10 typed meals and 10 barcode scans every month. Pro: unlimited, monthly or yearly.</p>
           </div>
-          <a class="pill" style="background:#fff;color:#e9774f;box-shadow:none" href="support.html#pro">How Pro works</a>
+          <a class="pill" href="support.html#pro">How Pro works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" style="padding-top:0">
+      <div class="wrap">
+        <div class="final">
+          <img class="logo" src="img/logo.png" alt="">
+          <h2>Ready to <span class="hl">thrive</span>?</h2>
+          <p>Download Calorama and log your next meal in seconds.</p>
+          <div class="stores">
+            <a class="store light" href="https://apps.apple.com/es/app/calorama-ai-calorie-counter/id6838458842">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.84-3.49.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.93 1.16 9.2.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.790.75 3.01.72c1.25-.02 2.04-1.13 2.8-2.25.88-1.29 1.24-2.54 1.26-2.6-.03-.01-2.42-.93-2.47-3.7zM14.08 5.84c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="store light" href="https://play.google.com/store/apps/details?id=es.caloramas.app&amp;hl=en">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.23.25-.36.63-.36 1.12v17.36c0 .49.13.87.36 1.12l.06.06 9.72-9.72v-.23L3.66 2.14l-.06.06zM16.62 15.38l-3.24-3.24v-.23l3.24-3.24.07.04 3.84 2.18c1.1.62 1.1 1.64 0 2.27l-3.84 2.18-.07.04zM16.69 15.34L13.38 12 3.6 21.78c.36.38.96.43 1.63.05l11.46-6.49M16.69 8.66L5.23 2.17c-.67-.38-1.27-.33-1.63.05L13.38 12l3.31-3.34z"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -74,8 +136,11 @@
 
   <footer>
     <div class="wrap">
-      <div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
-      <div>© Calorama</div>
+      <div>
+        <a class="brand" href="./"><img src="img/logo.png" alt="">Calorama</a>
+        <div><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete account</a></div>
+      </div>
+      <div>© Calorama · Snap. Track. Thrive.</div>
     </div>
   </footer>
 </body>
